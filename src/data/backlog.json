@@ -1,0 +1,56 @@
+[
+  {
+    "id": "marketplace-rag-citation",
+    "number": 1,
+    "title": "Citation-gated Marketplace RAG — every Champion answer cites at least one course ID",
+    "description": "The 60,000-course Marketplace is the largest knowledge asset in OpenSesame. Every Champion-facing workflow that answers a question ('which courses cover X?' / 'what compliance does Y need?' / 'what skill gaps map to Z?') should be retrieval-grounded and cite specific Marketplace course IDs + publisher + last-refresh-date. Day 1 fix: every Champion response must cite at least one indexed source. No citation = no answer + 'consult Workforce Reinvention CS' fallback.",
+    "estimate": "~3-5 days",
+    "businessOutcome": "Eliminates the biggest failure mode for a Champion-trusted AI surface: making up courses or misciting publishers. The Marketplace is the trust anchor — Champion workflows must compose against it, not around it.",
+    "evidence": "JD names 'production-grade Retrieval-Augmented Generation (RAG) systems' as the team's core competency. Marketplace catalog at 60,000+ courses is the obvious retrieval surface. Alerts panel in this demo shows a 4hr catalog refresh lag — the freshness component of grounding is real."
+  },
+  {
+    "id": "lab-eval-framework",
+    "number": 2,
+    "title": "Eval framework for the AI Innovation Lab's concept-to-beta cadence",
+    "description": "The Lab ships features from concept to beta in 3 weeks via 'AI agents write code and run tests' (per the May 14 2026 PR). The agent-written tests are a strong start, but per-prompt regression evals against a golden customer-scenario set don't appear publicly yet. Day 1 fix: golden set of 100 real Champion + customer queries with verified correct outcomes; regression test every Lab feature before each beta ship.",
+    "estimate": "~1 week",
+    "businessOutcome": "Defends the 3-week-to-beta promise as the feature surface grows. Prevents Lab-shipped features from drifting on quality as the agent-orchestration model scales. The JD names 'engineering rigor through Test-Driven Development (TDD), CI/CD automation, infrastructure-as-code practices' — this is the AI-specific layer of that.",
+    "evidence": "May 14 2026 Lab announcement explicitly frames the model as agents writing code + tests. The JD's 90-day objective names 'TDD and CI/CD practices.' Both real; this connects them."
+  },
+  {
+    "id": "champion-workflow-template",
+    "number": 3,
+    "title": "Forward-deployed embed template — first Sales Champion workflow in 2 weeks",
+    "description": "The JD's 30-day objective is 'small but meaningful workflow improvement.' Day 1 plan: embed with the Sales AI Champion for week 1, identify their top-3 pain spreadsheets, ship the highest-leverage one as a Marketplace-grounded automation in week 2. Pattern repeats for Marketing (weeks 9-18), Finance (19-28). Same 2-week-embed → 4-week-build → 2-week-measure rhythm I've used across other engagements.",
+    "estimate": "~2 weeks for first Champion ship; pattern replicates across teams",
+    "businessOutcome": "Hits the JD's stated 30-day deliverable on schedule with a real shipped artifact, not a research note. Establishes the forward-deployed pattern as the team's operating motion.",
+    "evidence": "JD's 30/60/90/180-day performance objectives are detailed and specific. The Sales/Marketing/Finance AI Champion structure is named. The Workforce Reinvention team's mandate is exactly this. This is the JD-as-spec."
+  },
+  {
+    "id": "mcp-server-bootstrap",
+    "number": 4,
+    "title": "Bootstrap MCP-style tool registry — Marketplace + Oro + Simon as composable tools",
+    "description": "Every Champion workflow + Lab feature + internal CS agent will eventually need the same primitives: Marketplace search, course-by-id, Oro skill-gap lookup, Simon course generation, customer-health query. Day 1 fix: bootstrap an MCP server fronting these as typed tools, so every downstream agent composes against the same surface with the same audit log + access controls. The leverage piece.",
+    "estimate": "~1 week",
+    "businessOutcome": "Cuts the per-agent build cost ~40% across the AI Workforce roadmap. Audit-logs every model interaction for SOC compliance. Sets the standard before the practice scales.",
+    "evidence": "I've shipped 4+ MCP servers across other projects exposing 60+ tools. The pattern is direct hands-on. The May 14 Lab announcement frames composable AI building as the operating model — this is the primitive layer."
+  },
+  {
+    "id": "compliance-variance-agent",
+    "number": 5,
+    "title": "Compliance Score variance investigator — first internal Workforce Reinvention agent",
+    "description": "Pechanga (4,300 employees, 90%+ compliance) is the case-study pattern. Internal CS spends time chasing 'why did this customer's compliance dip?' Day 1 fix: internal agent watches the customer base, detects variance, assembles evidence packet, drafts proactive CS comms. Same agent pattern that ports to Sales-call coach, Marketing campaign retro, Finance forecast helper.",
+    "estimate": "~1 week",
+    "businessOutcome": "Hours saved per CS rep per week. Catches the variance dip before the customer escalates. Validates the internal-agent pattern that scales to every team in Phase 2 of the roadmap.",
+    "evidence": "Pechanga's 4,300-employee + 90%+ compliance metric is public from foley.io customer case studies... wait, from opensesame.com/case-studies. The alerts panel shows the exact pattern: 'compliance reporting variance — 90%+ at risk of dropping below SLA.'"
+  },
+  {
+    "id": "observability-trace",
+    "number": 6,
+    "title": "Lab + Champion observability — Langfuse-equivalent tracing across every model call",
+    "description": "The Lab's 3-week-to-beta velocity is impressive but invisible without per-prompt observability. Day 1 fix: Langfuse-equivalent tracing on every Lab + Champion + internal-agent model call. Per-prompt latency, citation-hit rate, eval-pass rate, user-rating distribution. Cost monitoring per team. Anomaly alerting on runaway-prompt patterns.",
+    "estimate": "~3-5 days",
+    "businessOutcome": "Aaron Bridges + the Lab team get the dashboard they need to defend the 3-week-to-beta cadence as feature volume grows. Same Langfuse-equivalent pattern I've shipped across Anthropic + OpenAI integrations.",
+    "evidence": "JD explicitly names 'observability' as one of the 90-day deliverables. The AI Innovation Lab launched 16 days ago — observability is the standard week-3 add at this stage."
+  }
+]

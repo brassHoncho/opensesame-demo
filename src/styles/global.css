@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* OpenSesame brand palette — warm orange-red primary (the OpenSesame brand
+     signal), deep slate neutral for trust, soft warm surfaces. Names use the
+     `os-*` namespace so the source reads correctly to reviewers. */
+  --color-os-primary: #DC4626;
+  --color-os-primary-dark: #B53A1F;
+  --color-os-accent: #1F2937;
+  --color-os-bg: #FFFFFF;
+  --color-os-surface: #FBF8F5;
+  --color-os-border: #ECE4DC;
+  --color-os-text: #1F2937;
+  --color-os-text-muted: #6B7280;
+
+  --font-sans: Inter, system-ui, sans-serif;
+
+  --animate-pulse-attention: pulse-attention 2.4s ease-in-out infinite;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background: var(--color-os-bg);
+    color: var(--color-os-text);
+    font-family: var(--font-sans);
+  }
+}
+
+@keyframes pulse-attention {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(220, 70, 38, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(220, 70, 38, 0);
+  }
+}

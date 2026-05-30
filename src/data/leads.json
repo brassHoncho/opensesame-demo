@@ -1,0 +1,92 @@
+[
+  {
+    "id": "app-1",
+    "inquiry": "Align Technology — RAG-grounded internal compliance Q&A across Marketplace + custom Simon content. 217% participation lift case study; ready to expand.",
+    "channel": "Existing Customer",
+    "facilityId": "align",
+    "minutesAgo": 4,
+    "propensity": "high",
+    "routing": "Enterprise — Workforce Reinvention Engine"
+  },
+  {
+    "id": "app-2",
+    "inquiry": "Sony Electronics — multi-region rollout of Oro, 6 languages needed first wave. Simon ingest pipeline question.",
+    "channel": "Existing Customer",
+    "facilityId": "sony",
+    "minutesAgo": 11,
+    "propensity": "high",
+    "routing": "Enterprise — Oro + Simon"
+  },
+  {
+    "id": "app-3",
+    "inquiry": "Pechanga Resort Casino — 4,300 employees, 90%+ compliance benchmark. Variance dip flagged; need root-cause + intervention plan.",
+    "channel": "Existing Customer",
+    "facilityId": "pechanga",
+    "minutesAgo": 22,
+    "propensity": "high",
+    "routing": "Customer Success — Compliance Variance"
+  },
+  {
+    "id": "app-4",
+    "inquiry": "Williston Financial Group — saved $78K via Marketplace; asking about Oro skill-gap rollout for top 200 producers.",
+    "channel": "Existing Customer",
+    "facilityId": "wfg",
+    "minutesAgo": 38,
+    "propensity": "high",
+    "routing": "Enterprise — Oro Expansion"
+  },
+  {
+    "id": "app-5",
+    "inquiry": "du (UAE telecom) — Workforce Reinvention Engine pilot for 1,200-person customer-care org. Needs Arabic + English Simon content.",
+    "channel": "Existing Customer",
+    "facilityId": "du",
+    "minutesAgo": 52,
+    "propensity": "high",
+    "routing": "Enterprise — Workforce Reinvention pilot"
+  },
+  {
+    "id": "app-6",
+    "inquiry": "Andrews Distributing — beer distributor, asking about Sales-team AI Champion onboarding workflow. Currently use Salesforce.",
+    "channel": "Existing Customer",
+    "facilityId": "andrews",
+    "minutesAgo": 78,
+    "propensity": "medium",
+    "routing": "Customer Success — AI Champion onboarding"
+  },
+  {
+    "id": "app-7",
+    "inquiry": "Pregis (manufacturing) — safety training compliance + Simon custom content for hazmat handling. Plus tier.",
+    "channel": "Existing Customer",
+    "facilityId": "pregis",
+    "minutesAgo": 95,
+    "propensity": "high",
+    "routing": "Enterprise — Marketplace Plus + Simon"
+  },
+  {
+    "id": "app-8",
+    "inquiry": "McCarthy Holdings (construction) — asking if AI Coach can simulate OSHA inspection scenarios for site supervisors.",
+    "channel": "Existing Customer",
+    "facilityId": "mccarthy",
+    "minutesAgo": 110,
+    "propensity": "medium",
+    "routing": "Enterprise — AI Coach scenario expansion"
+  },
+  {
+    "id": "app-9",
+    "inquiry": "Bridgestone — homepage logo customer, exploring AI Innovation Lab co-development for tire-tech-specific training content.",
+    "channel": "Existing Customer",
+    "facilityId": "bridgestone",
+    "minutesAgo": 145,
+    "propensity": "high",
+    "routing": "Strategic — AI Innovation Lab co-build"
+  },
+  {
+    "id": "app-10",
+    "inquiry": "Land O'Lakes — Workforce Reinvention transformation interest; want Josh Blank perspective + 30/60/90 plan.",
+    "channel": "Existing Customer",
+    "facilityId": "lol",
+    "minutesAgo": 180,
+    "propensity": "high",
+    "routing": "Strategic — Workforce Reinvention motion"
+  }
+]

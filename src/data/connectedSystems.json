@@ -1,0 +1,43 @@
+{
+  "reinvention": [
+    { "name": "Marketplace API", "category": "Course Catalog · 60K courses", "lastSyncMinutesAgo": 2, "status": "warn", "metric": "4hr refresh lag" },
+    { "name": "Customer Salesforce / CRM", "category": "Account system of record", "lastSyncMinutesAgo": 3, "status": "ok" },
+    { "name": "Workforce Reinvention Engine", "category": "Integrated motion · advisory + tooling", "lastSyncMinutesAgo": 1, "status": "ok" }
+  ],
+  "lab": [
+    { "name": "Anthropic Claude / OpenAI", "category": "LLM provider", "lastSyncMinutesAgo": 1, "status": "ok", "metric": "47 evals pending" },
+    { "name": "Code Generation Agents", "category": "AI Innovation Lab core", "lastSyncMinutesAgo": 2, "status": "ok", "metric": "18-day avg concept→beta" },
+    { "name": "Test Generation + Run", "category": "Lab CI · agent-authored", "lastSyncMinutesAgo": 4, "status": "ok" },
+    { "name": "Human Review Gate", "category": "Product vision + customer insight", "lastSyncMinutesAgo": 6, "status": "ok" }
+  ],
+  "products": [
+    { "name": "Simon Pipeline", "category": "AI Course Creation", "lastSyncMinutesAgo": 1, "status": "ok", "metric": "8,412 courses MTD" },
+    { "name": "Oro Skill Gap Engine", "category": "Patented assessment", "lastSyncMinutesAgo": 8, "status": "ok" },
+    { "name": "AI Coach Scenario Engine", "category": "Branching dialogue + corpus", "lastSyncMinutesAgo": 12, "status": "ok" },
+    { "name": "Marketplace Search", "category": "60K-course discovery", "lastSyncMinutesAgo": 4, "status": "warn" }
+  ],
+  "customers": [
+    { "name": "Customer LMS Integrations", "category": "SCORM / xAPI / cmi5", "lastSyncMinutesAgo": 3, "status": "ok" },
+    { "name": "Salesforce CRM", "category": "Account intel", "lastSyncMinutesAgo": 14, "status": "ok" },
+    { "name": "Customer Success Platform", "category": "Health scoring", "lastSyncMinutesAgo": 7, "status": "ok" }
+  ],
+  "systems": [
+    { "name": "Marketplace Catalog (60K courses)", "category": "Core SaaS — 15-year foundation", "lastSyncMinutesAgo": 1, "status": "ok", "metric": "150+ publishers · 70+ languages" },
+    { "name": "Simon (AI Course Creation)", "category": "AI Product", "lastSyncMinutesAgo": 1, "status": "ok", "metric": "8,412 courses MTD" },
+    { "name": "Oro (Personalized Talent Growth)", "category": "AI Product · patented assessment", "lastSyncMinutesAgo": 8, "status": "ok" },
+    { "name": "AI Coach (Scenario Practice)", "category": "AI Product · role-play", "lastSyncMinutesAgo": 12, "status": "ok" },
+    { "name": "Anthropic Claude / OpenAI", "category": "LLM provider", "lastSyncMinutesAgo": 1, "status": "ok" },
+    { "name": "Meridian LMS Partner", "category": "Confirmed partner integration", "lastSyncMinutesAgo": 360, "status": "warn", "metric": "412 configs pending sync" },
+    { "name": "Content Publisher Network", "category": "150+ publishers + CDN", "lastSyncMinutesAgo": 22, "status": "warn", "metric": "CDN lag on 38 tenants" },
+    { "name": "Customer LMS Integrations", "category": "SCORM / xAPI / cmi5", "lastSyncMinutesAgo": 3, "status": "ok" },
+    { "name": "Slack + MS Teams + Email", "category": "Oro in-workflow delivery", "lastSyncMinutesAgo": 4, "status": "ok" },
+    { "name": "Salesforce / CRM", "category": "Account system of record", "lastSyncMinutesAgo": 14, "status": "ok" }
+  ],
+  "champions": [
+    { "name": "Salesforce / CRM", "category": "Sales AI Champion base", "lastSyncMinutesAgo": 3, "status": "ok" },
+    { "name": "Marketplace API (RAG corpus)", "category": "60K-course retrieval", "lastSyncMinutesAgo": 2, "status": "warn" },
+    { "name": "Marketing Automation", "category": "Email · segments · cohorts", "lastSyncMinutesAgo": 7, "status": "ok" },
+    { "name": "Finance / ERP", "category": "Revenue · seat counts · cohort ROI", "lastSyncMinutesAgo": 22, "status": "ok" },
+    { "name": "Anthropic Claude / OpenAI", "category": "Champion-facing LLM", "lastSyncMinutesAgo": 1, "status": "ok" }
+  ]
+}

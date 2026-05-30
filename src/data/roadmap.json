@@ -1,0 +1,117 @@
+[
+  {
+    "phase": 1,
+    "pillarNumber": 1,
+    "title": "RAG Foundations — Marketplace as a Citable Knowledge Surface",
+    "summary": "The 60,000-course Marketplace is OpenSesame's largest knowledge asset. Phase 1 turns it into a citable retrieval surface every internal agent + Champion workflow grounds against. Course IDs as anchors, publisher metadata as filters, freshness SLAs as discipline. This is the JD's 'production-grade RAG' line, made concrete.",
+    "steps": [
+      { "day": "Day 1-3", "description": "Architecture review with Aaron Bridges + Workforce Reinvention engineering. Inventory current Marketplace API, indexing freshness, ranking signals." },
+      { "day": "Day 4-7", "description": "Versioned retrieval index over 60K courses with publisher + language + compliance-flag metadata. Effective-date freshness on every chunk." },
+      { "day": "Day 8-12", "description": "Citation-required output across every Champion workflow — every answer cites at least one Marketplace course ID + publisher." },
+      { "day": "Day 13-17", "description": "Eval framework — golden set of 100 real Champion-asked queries with verified correct course matches. Regression test before every retrieval update." },
+      { "day": "Day 18-22", "description": "Multi-language retrieval — 70+ languages, locale-aware ranking. Pet customer pilot: du (UAE, Arabic + English)." },
+      { "day": "Day 23-30", "description": "Catalog refresh SLA — 4hr lag is the alert state; target sub-15min for new publisher content. Webhook-driven instead of batch." },
+      { "day": "Day 31-45", "description": "Per-customer grounding — Power tier gets a customer-specific corpus extension (their internal Simon content + Marketplace subset)." },
+      { "day": "Day 46-60", "description": "Observability — Langfuse-equivalent trace logging on every retrieval. Cache hit rate, citation freshness, locale coverage." },
+      { "day": "Day 61-75", "description": "Self-service portal — Champions can spin up new retrieval-grounded workflows without engineering involvement." },
+      { "day": "Day 76-90", "description": "Production hardening: SOC 2 ready, daily eval health check, on-call runbook." }
+    ]
+  },
+  {
+    "phase": 1,
+    "pillarNumber": 2,
+    "title": "AI Champion Workflow — Sales, Marketing, Finance",
+    "summary": "The JD names this surface directly — embed with non-technical AI Champions across Sales/Marketing/Finance. Phase 1 ships the first three Champion-facing automations under human-in-the-loop approval. The pattern proves out; rotation continues in Phase 2.",
+    "steps": [
+      { "day": "Day 1-7", "description": "Embed with the Sales AI Champion for 2 weeks. Identify top 5 manual workflows ripe for automation." },
+      { "day": "Day 8-15", "description": "Sales Champion v1 — Account-prep brief auto-drafted from Salesforce + Marketplace usage data + Oro skill-gap signal." },
+      { "day": "Day 16-25", "description": "Marketing Champion v1 — segment-aware email draft from Marketplace cohort analysis + brand voice + compliance check." },
+      { "day": "Day 26-35", "description": "Finance Champion v1 — ROI-on-Marketplace calculator with assumption disclosure + audit trail. Williston Financial $78K-savings story as the validation example." },
+      { "day": "Day 36-50", "description": "Champion-side UX — every agent action queued for the Champion to review before execution. Confidence-scored. Trust built before autonomy." },
+      { "day": "Day 51-75", "description": "Embed rotation to Marketing Champion (weeks 9-18), then Finance (19-28). Same 2-week-embed → 4-week-build → 2-week-measure pattern." },
+      { "day": "Day 76-90", "description": "Champion-facing portal — non-technical Champions clone, edit, and ship their own workflows. Forward-deployed engineer offboards once trust is earned." }
+    ]
+  },
+  {
+    "phase": 1,
+    "pillarNumber": 3,
+    "title": "AI Innovation Lab Integration — Ship Into the 3-Week Cadence",
+    "summary": "The May 14 2026 AI Innovation Lab is OpenSesame's stated operating model: 'AI-native model where intelligent agents write code and run tests; features from concept to beta in 3 weeks.' Workforce Reinvention's AI Engineer joins that cadence on day 1. Phase 1 = first agent-authored feature shipped, eval framework integrated, retro published.",
+    "steps": [
+      { "day": "Day 1-7", "description": "Lab orientation with Aaron Bridges + the Austin team. Understand the agent-orchestration pattern + human-review gates." },
+      { "day": "Day 8-15", "description": "First Lab feature — agent-authored MVP of a Champion-facing micro-tool. Ship to beta in 3 weeks." },
+      { "day": "Day 16-30", "description": "Eval framework integration — every Lab-shipped feature gets retrieval-grounded eval + per-prompt regression suite." },
+      { "day": "Day 31-45", "description": "Second Lab feature — same cadence, harder problem class. Validate the model holds." },
+      { "day": "Day 46-60", "description": "Cost monitoring — token spend per Lab feature per stage. Surface in Aaron's CTO update." },
+      { "day": "Day 61-90", "description": "Retro on first 90 days: what's the actual concept-to-beta avg? Where does the human-review gate matter most?" }
+    ]
+  },
+  {
+    "phase": 1,
+    "pillarNumber": 4,
+    "title": "Customer Compliance Variance Investigator",
+    "summary": "Pechanga (4,300 employees, 90%+ compliance) is the case-study customer pattern. Internal CS teams spend significant time chasing 'why did this customer's compliance rate dip?' Day 1 ship: an internal agent that watches the customer base, detects compliance variance, assembles evidence + drafts proactive CS comms.",
+    "steps": [
+      { "day": "Day 1-5", "description": "Schema design — what 'compliance variance' actually means per customer (course type, role, regulator, seat segment)." },
+      { "day": "Day 6-15", "description": "Detector — watches the customer base, fires on threshold breaches. Pechanga + Pregis + Andrews as the first three customers." },
+      { "day": "Day 16-25", "description": "Evidence packet — root cause likelihood (course completion lag, seat reassignment, deactivated user pool) ranked + cited." },
+      { "day": "Day 26-40", "description": "CS-facing comms drafter — proactive customer outreach in CS voice, with the specific data attached." },
+      { "day": "Day 41-75", "description": "Closed-loop measurement — did the intervention work? Wire results back to the detector's confidence model." },
+      { "day": "Day 76-90", "description": "Pattern formalized — this is the template for every Workforce Reinvention internal agent that follows." }
+    ]
+  },
+  {
+    "phase": 2,
+    "pillarNumber": 5,
+    "title": "Navigator-Style Tool Registry — Composable Agent Surface",
+    "summary": "Today's Champion workflows are single-purpose. Phase 2 makes them composable: every Marketplace API surface, every Oro lookup, every Simon generation step becomes a typed tool. AI agents (Champions, Lab features, internal CS workflows) all compose against the same registry. This is the MCP-pattern leverage piece.",
+    "steps": [
+      { "day": "Day 91-105", "description": "Tool registry v0 — Marketplace search, course-by-id, publisher metadata, Oro skill-gap lookup, Simon course generation, customer-health query." },
+      { "day": "Day 106-125", "description": "MCP server fronting Marketplace + Oro data. Every model interaction audit-logged for SOC compliance." },
+      { "day": "Day 126-145", "description": "Champion workflows refactored to compose against the tool registry instead of bespoke implementations." },
+      { "day": "Day 146-165", "description": "Lab features built on the tool registry — concept-to-beta cadence accelerates because the primitives are reusable." },
+      { "day": "Day 166-180", "description": "Per-customer agent profile — Power-tier customers get a customized tool set + grounding layer." }
+    ]
+  },
+  {
+    "phase": 2,
+    "pillarNumber": 6,
+    "title": "Internal AI Workforce — Cross-Functional Agent Fleet",
+    "summary": "Beyond customer-facing Champions: AI agents working for internal OpenSesame teams. CS variance investigator (Phase 1 generalizes), Sales-call coach, marketing campaign retro generator, finance forecast helper. The team multiplier.",
+    "steps": [
+      { "day": "Day 91-105", "description": "Sales-coaching agent — reviews account-prep briefs vs. actual call outcomes, drafts coaching notes for managers." },
+      { "day": "Day 106-125", "description": "Marketing campaign retro generator — auto-summarizes campaign performance against forecast + drafts retro deck." },
+      { "day": "Day 126-145", "description": "Finance forecast helper — Marketplace seat-count + cohort retention trends → bottoms-up forecast draft." },
+      { "day": "Day 146-165", "description": "Workforce Reinvention CS pod — every enterprise customer gets an internal agent watching their adoption surface." },
+      { "day": "Day 166-180", "description": "All internal agents share the same tool registry + eval framework + audit log. Pattern scales." }
+    ]
+  },
+  {
+    "phase": 2,
+    "pillarNumber": 7,
+    "title": "Simon Co-Authoring Loop — Customer-Side Agent",
+    "summary": "Simon today auto-generates courses from uploaded assets. Phase 2 makes it conversational: a customer-side agent that co-authors a curriculum across multiple rounds, grounded in their internal data + 60K Marketplace context, with measurable engagement / completion lift.",
+    "steps": [
+      { "day": "Day 91-110", "description": "Conversational Simon — multi-turn interview with the customer's L&D owner about their org, roles, skill gaps." },
+      { "day": "Day 111-130", "description": "Marketplace-grounded recommendation surface — 'here are 12 courses from the catalog + 3 we'd generate to fill the gaps.'" },
+      { "day": "Day 131-150", "description": "Audit trail — every recommendation cites Marketplace courses + Oro skill mappings." },
+      { "day": "Day 151-170", "description": "Engagement loop — did the customer's employees actually complete what Simon proposed? Feedback into the next round." },
+      { "day": "Day 171-180", "description": "Productize — Simon Co-Authoring becomes part of the Workforce Reinvention Engine motion." }
+    ]
+  },
+  {
+    "phase": 3,
+    "pillarNumber": 8,
+    "title": "OpenSesame as Workforce Reinvention Infrastructure",
+    "summary": "Year-2 thesis: OpenSesame's Marketplace + Simon + Oro + AI Coach surface becomes embeddable infrastructure for partner LMSes, HRIS platforms, and customer-built internal portals. Meridian is the public proof-of-concept partner. Phase 3 generalizes that motion.",
+    "steps": [
+      { "day": "Day 181-200", "description": "Public API audit — what's exposed today, what's gated, what's missing. Meridian as the model partner." },
+      { "day": "Day 201-225", "description": "Embeddable Oro widget — customer LMS or HRIS can render Oro skill-gap UI inline." },
+      { "day": "Day 226-250", "description": "Simon-as-a-Service — partner platforms call Simon's course-generation pipeline via API." },
+      { "day": "Day 251-280", "description": "Per-vertical partner — first dedicated partner in healthcare, manufacturing, and finance verticals." },
+      { "day": "Day 281-310", "description": "Partner portal — application tracking, revenue share reporting, embeddable widgets, dev docs." },
+      { "day": "Day 311-345", "description": "Compliance + abuse — partner KYC, fraud monitoring, per-partner volume caps." },
+      { "day": "Day 346-365", "description": "Year-1 retrospective. Partner-channel revenue as % of total. OpenSesame positioned as the embeddable Workforce Reinvention layer for the L&D market." }
+    ]
+  }
+]

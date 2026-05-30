@@ -1,0 +1,30 @@
+[
+  {
+    "id": "don-spear",
+    "name": "Don Spear",
+    "role": "CEO & Co-Founder",
+    "ownsTabs": ["overview", "customers"],
+    "bio": "CEO and Co-Founder of OpenSesame (2011). Public face of the company. Quoted in the May 14 2026 AI Innovation Lab launch announcement: 'OpenSesame is built on the belief that better training builds stronger organizations.' Sets the AI-native direction for a 15-year-old corporate L&D leader serving thousands of customers."
+  },
+  {
+    "id": "josh-blank",
+    "name": "Josh Blank",
+    "role": "President, CPO & Co-Founder",
+    "ownsTabs": ["reinvention", "products"],
+    "bio": "Public owner of the Workforce Reinvention strategy. Authored the 'Q&A with President and CPO' blog post that defines what the Workforce Reinvention Engine is. Drives product across Marketplace, Simon, Oro, and AI Coach."
+  },
+  {
+    "id": "aaron-bridges",
+    "name": "Aaron Bridges",
+    "role": "Co-Founder · VP Engineering (likely CTO)",
+    "ownsTabs": ["lab", "systems", "champions", "roadmap"],
+    "bio": "Co-Founder; sources split between VP Engineering and CTO. Likely the technical owner of the May 14 2026 AI Innovation Lab — Austin-based, 'AI-native model where intelligent agents write code and run tests.' Most plausible report-to for the AI Engineer, Workforce Reinvention role."
+  },
+  {
+    "id": "tom-turnbull",
+    "name": "Tom Turnbull",
+    "role": "Co-Founder · Board Member",
+    "ownsTabs": ["overview"],
+    "bio": "Co-Founder, board member. Less public-facing than the active leadership trio but on the founding cap table. Listed for completeness — the demo wires the executives who actually own the surfaces I'd ship against."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "tmpl-1", "inquiry": "Champion · Sales — 'Find all courses about [vertical/role/scenario]' with RAG-grounded answer + citation to specific Marketplace course IDs", "category": "AI Champion · Sales", "routedToFlagshipPct": 94, "lastSeenMinutesAgo": 4 },
+  { "id": "tmpl-2", "inquiry": "Champion · Marketing — 'Draft customer-segment email about new course pack' with brand voice + compliance-safe copy", "category": "AI Champion · Marketing", "routedToFlagshipPct": 91, "lastSeenMinutesAgo": 12 },
+  { "id": "tmpl-3", "inquiry": "Champion · Finance — 'Calculate ROI on Marketplace subscription for this customer segment' with audit trail + assumption disclosure", "category": "AI Champion · Finance", "routedToFlagshipPct": 88, "lastSeenMinutesAgo": 28 },
+  { "id": "tmpl-4", "inquiry": "Workforce · 'What's the right Oro learning path for [role/skill gap]' with grounding to internal job architecture + Marketplace course IDs", "category": "Workforce Reinvention · Oro", "routedToFlagshipPct": 92, "lastSeenMinutesAgo": 42 },
+  { "id": "tmpl-5", "inquiry": "Simon · 'Generate a course on [internal topic] from these source assets' with auto-outline + WCAG check + 70-language translation", "category": "Simon · Course Creation", "routedToFlagshipPct": 96, "lastSeenMinutesAgo": 64 },
+  { "id": "tmpl-6", "inquiry": "AI Coach · 'Simulate [scenario] for [role]' with branching dialogue + grounded best-practice corpus", "category": "AI Coach · Scenario", "routedToFlagshipPct": 86, "lastSeenMinutesAgo": 92 },
+  { "id": "tmpl-7", "inquiry": "Lab · Concept-to-beta pipeline — 'Sketch this feature, write tests, ship a prototype in 3 weeks' with human review at scope + ship gates", "category": "AI Innovation Lab", "routedToFlagshipPct": 89, "lastSeenMinutesAgo": 140 },
+  { "id": "tmpl-8", "inquiry": "Workforce · Compliance variance investigator — 'Why did [customer]'s compliance rate dip?' with evidence packet + remediation suggested", "category": "Workforce Reinvention · CS", "routedToFlagshipPct": 79, "lastSeenMinutesAgo": 180 },
+  { "id": "tmpl-9", "inquiry": "Champion · Sales — Account-prep brief: 'What's [customer]'s training usage pattern and where's expansion opportunity?'", "category": "AI Champion · Sales", "routedToFlagshipPct": 84, "lastSeenMinutesAgo": 240 },
+  { "id": "tmpl-10", "inquiry": "Workforce · Customer health scorer — auto-detect customers at risk of churn from usage-pattern decay + draft proactive CS comms", "category": "Workforce Reinvention · CS", "routedToFlagshipPct": 76, "lastSeenMinutesAgo": 360 }
+]

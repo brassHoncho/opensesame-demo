@@ -1,0 +1,67 @@
+# OpenSesame Workforce Reinvention Workbench — Demo Dashboard
+
+> An AI-native operational dashboard for [OpenSesame](https://www.opensesame.com), built by [Sterling Mull](https://sterlingmull.com) as part of his application for the AI Engineer, Workforce Reinvention role. The demo demonstrates the JD's "we don't focus on typical job requirements; instead, we're interested in specific examples from your past experiences" framing via tailored hiring artifact instead of generic resume.
+
+## Subject
+
+- [OpenSesame](https://www.opensesame.com) — corporate L&D SaaS. Founded 2011. HQ Portland OR. AI Innovation Lab Austin TX. 60,000+ courses across 70+ languages from 150+ publishers. Serving thousands of organizations including 150+ Global 2000 companies. ~300 employees. $33.9M revenue (2025, Latka).
+- [OpenSesame Customers](https://www.opensesame.com/customers) — case studies + named logos
+- [AI Innovation Lab launch (May 14 2026 GlobeNewsWire)](https://www.globenewswire.com/news-release/2026/05/14/3294983/0/en/OpenSesame-Launches-AI-Innovation-Lab-to-Redefine-How-Workforce-Development-Solutions-Are-Built.html) — the most recent and most relevant signal
+- [Workforce Reinvention page](https://www.opensesame.com/workforce-reinvention) + [Josh Blank Q&A](https://www.opensesame.com/blog/qna-with-opensesame-president-and-cpo-workforce-reinvention)
+- [JMI Equity $50M Series D (July 2021)](https://www.jmi.com/global-elearning-innovator-opensesame-receives-50-million-strategic-growth-investment-from-jmi-equity-and-existing-investors/)
+
+## Tabs
+
+- [Overview](/#overview): hero KPIs (60K+ courses, 70+ languages, 150+ publishers, founded 2011, May 14 Lab launch), Simon course-generation chart, alerts, recent customer activity
+- [Workforce Reinvention](/#reinvention): Josh Blank's strategy domain — 4 pillars (Software + Content + Services + Lab) + AI Champion onboarding funnel
+- [AI Innovation Lab](/#lab): Aaron Bridges' Austin team — concept-to-beta cadence + Lab feature pipeline + eval framework gap
+- [Products](/#products): Marketplace + Simon + Oro + AI Coach + Workforce Reinvention Engine + AI Innovation Lab
+- [Customers](/#customers): 15 named real customers (Sony, Align, Pechanga, Andrews, Pregis, McCarthy, Williston, du, Aspen, Land O'Lakes, Toshiba, Travel + Leisure, Bridgestone, Siemens, ADT) + 106 illustrative seeded orgs
+- [Connected Systems](/#systems): Aaron's tech-ops domain — products + LLM providers + LMS partners (Meridian) + content publisher network + customer integrations
+- [Roadmap](/#roadmap): Day 1 Backlog + 8 pillars across 3 phases tied to JD's 30/60/90/180 + AI Lab cadence + Workforce Reinvention Engine motion
+- [AI Champions](/#champions): forward-deployed builder pattern — 5-team 12-month embed rotation (Sales → Marketing → Finance → CS → Lab) + 6 internal agents + token-spend attribution
+
+## Real public-source data
+
+- 60,000+ courses, 70+ languages, 150+ publishers, ~300 employees, $33.9M revenue (2025) — all from [opensesame.com](https://www.opensesame.com) + [Latka](https://getlatka.com/companies/opensesame.com)
+- May 14 2026 AI Innovation Lab launch — Austin-based; 'AI-native model where intelligent agents write code and run tests; features from concept to beta in 3 weeks' — per GlobeNewsWire
+- 4 named co-founders:
+  - **Don Spear** (CEO & Co-Founder) — public face, quoted in AI Innovation Lab launch PR
+  - **Josh Blank** (President, CPO & Co-Founder) — owns Workforce Reinvention strategy, authored Q&A blog
+  - **Aaron Bridges** (Co-Founder · likely CTO / VP Engineering) — public technical leader
+  - **Tom Turnbull** (Co-Founder · board)
+- Series D $50M July 2021 (JMI Equity); total funding ~$102-107M (Tracxn / Crunchbase)
+- 15 named public customers: Sony Electronics, Align Technology, Pechanga Resort Casino, Andrews Distributing, Pregis, McCarthy Holdings, Williston Financial Group, du (UAE telecom), Aspen, Land O'Lakes, Toshiba, Travel + Leisure, Bridgestone, Siemens, ADT
+- 10 named industries: Healthcare, Financial Services, Manufacturing, Retail & F&B, Construction, Telecommunications, Legal, Utilities, Non-Profit & Public Sector, Hospitality & Leisure
+- 6 named product modules: Marketplace (60K-course catalog), Simon (AI course creation, 70+ language translation, WCAG-compliant), Oro (personalized talent growth with patented color skill-gap assessment), AI Coach (high-stakes scenario practice), Workforce Reinvention Engine (integrated motion), AI Innovation Lab (May 14 2026)
+- 3 named pricing-tier categories (quote-based, no public dollar figures): Marketplace subscription, Plus tier (Hoopis Performance Network included), Enterprise
+- Meridian LMS confirmed partner integration
+- G2 awards (High Performer Winter 2025, Best Support Enterprise, Top 50 Education); Learning Technologies Awards 2025 Gold
+
+## Illustrative seeded data (flagged honestly by the Co-Pilot)
+
+- 121 customer orgs in the demo (15 real named + 106 illustrative seeded orgs with vertical-typical names)
+- Per-customer seat counts, completion rates, Simon course-generation counts beyond public disclosures
+- Today's alerts (the catalog refresh lag, Meridian sync backlog, §382-style hallucination flag are plausible failure patterns, not verified incidents)
+- AI Champions token spend, internal-agent eval pass rates, prompt registry — illustrative architecture sketch
+- Driver onboarding... wait, AI Champion onboarding cohort numbers — directional, not from internal data
+
+## Day 1 Backlog evidence
+
+Grounded in the May 14 2026 AI Innovation Lab launch PR, the JD's 30/60/90/180-day objectives, the AI Champion Sales/Marketing/Finance framing, the Marketplace's 60K-course retrieval surface, and industry-standard multi-vendor + RAG patterns.
+
+1. Citation-gated Marketplace RAG — every Champion answer cites at least one course ID
+2. Eval framework for the AI Innovation Lab's concept-to-beta cadence
+3. Forward-deployed embed template — first Sales Champion workflow in 2 weeks
+4. Bootstrap MCP-style tool registry — Marketplace + Oro + Simon as composable tools
+5. Compliance Score variance investigator — first internal Workforce Reinvention agent
+6. Lab + Champion observability — Langfuse-equivalent tracing across every model call
+
+## Stack
+
+[React 19](https://react.dev) · [Vite 8](https://vite.dev) · [TypeScript](https://www.typescriptlang.org) · [Tailwind CSS 4](https://tailwindcss.com) · [Recharts](https://recharts.org) · [Vercel AI SDK](https://sdk.vercel.ai) · [Anthropic Claude SDK](https://www.anthropic.com) · [Vitest](https://vitest.dev) · [ElevenLabs](https://elevenlabs.io) (audio walkthrough) · Vercel deploy + Cloudflare DNS.
+
+## Repository
+
+- Source: [github.com/brassHoncho/opensesame-demo](https://github.com/brassHoncho/opensesame-demo)
+- Author: [Sterling Mull](https://sterlingmull.com) · [sterlingmull.com](https://sterlingmull.com)

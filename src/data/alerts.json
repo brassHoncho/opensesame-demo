@@ -1,0 +1,66 @@
+[
+  {
+    "id": "alert-1",
+    "severity": "critical",
+    "message": "Sales AI Champion request stalled — 'segment customers by industry training mix' workflow blocked on RAG retrieval freshness (catalog refresh lag 4hr)",
+    "timestampMinutesAgo": 12,
+    "tab": "champions",
+    "askPrompt": "Walk me through how the Sales AI Champion 'segment by industry training mix' workflow should handle catalog refresh lag — what's the right fallback path?"
+  },
+  {
+    "id": "alert-2",
+    "severity": "warn",
+    "message": "AI Innovation Lab eval queue at 47 prompts pending review — 3-week concept-to-beta cadence pressure on Friday's shipping cohort",
+    "timestampMinutesAgo": 38,
+    "tab": "lab",
+    "askPrompt": "How should the AI Innovation Lab eval queue be triaged when at 47 pending vs the 3-week concept-to-beta SLA? What's the right batching pattern?"
+  },
+  {
+    "id": "alert-3",
+    "severity": "warn",
+    "message": "Workforce Reinvention internal cohort: 14 enterprise customers in 'AI Champion onboarding' but only 4 have shipped first internal automation — drop-off pattern",
+    "timestampMinutesAgo": 96,
+    "tab": "reinvention",
+    "askPrompt": "What's driving the AI Champion drop-off between onboarding and shipping their first internal automation? How do we de-friction step 2?"
+  },
+  {
+    "id": "alert-4",
+    "severity": "info",
+    "message": "Simon course-creation: 8,412 courses generated this month across 70+ languages (28% growth WoW); avg time-to-publish 6 min vs 4 weeks traditional",
+    "timestampMinutesAgo": 180,
+    "tab": "products",
+    "askPrompt": "Show me the Simon course-creation growth pattern. What's driving the WoW growth and where's the next product expansion most leveraged?"
+  },
+  {
+    "id": "alert-5",
+    "severity": "critical",
+    "message": "Align Technology (217% participation lift case study customer) requesting RAG-grounded internal compliance Q&A — Oro integration scope question",
+    "timestampMinutesAgo": 240,
+    "tab": "customers",
+    "askPrompt": "Walk me through the Align Technology request — RAG-grounded internal compliance Q&A. How does this compose against Oro's existing skill-gap surface?"
+  },
+  {
+    "id": "alert-6",
+    "severity": "warn",
+    "message": "Meridian LMS partner integration: 412 customer-side configurations pending sync — content publisher CDN lag affecting 38 enterprise tenants",
+    "timestampMinutesAgo": 360,
+    "tab": "systems",
+    "askPrompt": "Why is the Meridian LMS partner sync lagging and how does the publisher CDN failover pattern work? What's at risk for those 38 tenants?"
+  },
+  {
+    "id": "alert-7",
+    "severity": "info",
+    "message": "AI Innovation Lab: 11 features shipped from concept to beta in last 30 days, avg 18 days (vs 21-day target). 'AI agents write code + tests' model holding the cadence.",
+    "timestampMinutesAgo": 480,
+    "tab": "lab",
+    "askPrompt": "Show me the AI Innovation Lab cadence — 18-day avg vs 21-day target. Which feature classes ship fastest and which lag?"
+  },
+  {
+    "id": "alert-8",
+    "severity": "warn",
+    "message": "Pechanga Resort Casino (4,300 employee customer) compliance reporting variance — 90%+ compliance rate at risk of dropping below SLA for Q2",
+    "timestampMinutesAgo": 18,
+    "tab": "customers",
+    "askPrompt": "Walk me through the Pechanga compliance variance — what's driving the dip and what's the right intervention before Q2 close?"
+  }
+]
